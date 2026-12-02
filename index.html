@@ -678,12 +678,202 @@
 
         <section id="analysis">
 
-            <h2>Data Analysis</h2>
+    <h2>Data Analysis</h2>
 
-            <p></p>
+    <p>
+        This analysis examines intergenerational economic mobility in
+        Gravesend, Brooklyn, using data from the Opportunity Atlas.
+        The analysis compares the predicted adult income ranks of
+        children whose parents were at the 25th income percentile
+        with outcomes across Brooklyn and New York City.
+        Of the 41 Census tracts identified in Gravesend, 40 were
+        available for analysis.
+    </p>
 
-        </section>
+    <h3>1. Average Economic Mobility</h3>
 
+    <img src="hc7_figure1.png"
+         alt="Average economic mobility comparison"
+         width="100%">
+
+    <p>
+        Gravesend demonstrates higher economic mobility compared to
+        Brooklyn and New York City. The average income rank in
+        Gravesend is 0.545, compared to 0.447 in Brooklyn and
+        0.452 in NYC. Gravesend exceeds the Brooklyn average by
+        9.8 percentile points and the NYC average by 9.3 percentile
+        points. These findings suggest that children growing up
+        in lower-income families in Gravesend tend to achieve
+        higher income ranks as adults.
+    </p>
+
+    <h3>2. Distribution of Economic Mobility</h3>
+
+    <img src="hc7_figure2.png"
+         alt="Distribution of economic mobility"
+         width="100%">
+
+    <p>
+        The histogram shows that economic mobility outcomes in
+        Gravesend are concentrated between the 52nd and 59th
+        income percentiles, while Brooklyn's outcomes are more
+        widely distributed. Gravesend's distribution is shifted
+        to the right of Brooklyn's distribution, indicating
+        stronger economic mobility. The narrower distribution
+        also suggests that favorable outcomes are relatively
+        consistent throughout the neighborhood.
+    </p>
+
+    <h3>3. Variability of Economic Mobility</h3>
+
+    <img src="hc7_figure3.png"
+         alt="Economic mobility box plot"
+         width="100%">
+
+    <p>
+        The box plot demonstrates that Gravesend has higher and
+        more consistent economic mobility outcomes than Brooklyn
+        and New York City. Gravesend has a higher median and a
+        smaller interquartile range, indicating less variation
+        between Census tracts. However, several unusually low
+        values demonstrate that economic opportunities are not
+        equally distributed throughout the neighborhood.
+    </p>
+
+    <h3>4. Economic Mobility by Census Tract</h3>
+
+    <img src="hc7_figure4.png"
+         alt="Economic mobility by Gravesend Census tract"
+         width="100%">
+
+    <p>
+        The horizontal bar chart reveals differences in economic
+        mobility among individual Census tracts in Gravesend.
+        Tract 30600 has the highest income rank of approximately
+        0.622, followed by tracts 39000 and 41000. In contrast,
+        tract 38200 has the lowest income rank of approximately
+        0.408. The difference between the highest and lowest
+        tracts is approximately 21.4 percentile points.
+        These differences demonstrate that children growing up
+        within the same neighborhood can experience considerably
+        different economic outcomes.
+    </p>
+
+    <h3>5. Geographic Distribution of Economic Mobility</h3>
+
+    <img src="hc7_figure5.png"
+         alt="Geographic distribution of mobility in Gravesend"
+         width="100%">
+
+    <p>
+        The geographic scatter plot demonstrates how economic
+        mobility varies across Gravesend. Many Census tracts
+        with relatively high mobility outcomes are located in
+        the central and southern portions of the neighborhood.
+        However, several lower-performing tracts are located
+        near higher-performing ones. This suggests that
+        geographic proximity does not necessarily guarantee
+        similar economic opportunities. Differences in access
+        to education, employment, housing, and community
+        resources could contribute to these patterns.
+        Further research is necessary to determine their
+        specific causes.
+    </p>
+
+    <h3>6. Gravesend Compared to Brooklyn Average</h3>
+
+    <img src="hc7_figure6.png"
+         alt="Percentage of Gravesend tracts above Brooklyn average"
+         width="100%">
+
+    <p>
+        The pie chart reveals that 92.5% of Gravesend's Census
+        tracts with available data have economic mobility
+        outcomes above Brooklyn's average, while only 7.5%
+        fall below it. Out of the 40 analyzed Census tracts,
+        37 exceed the borough average and only three fall
+        below it. This finding demonstrates that Gravesend's
+        relatively high average is not driven solely by a
+        small number of exceptionally successful tracts.
+        Instead, favorable economic mobility outcomes are
+        widespread throughout the neighborhood.
+    </p>
+
+    <h3>Historical and Policy Connections</h3>
+
+    <p>
+        The findings from this analysis connect to the research
+        conducted in HC3 and HC4 regarding the relationship
+        between geographic location and intergenerational
+        economic mobility. Previous research identified
+        historical housing discrimination, residential
+        segregation, educational opportunities, and employment
+        accessibility as factors that may influence economic
+        outcomes.
+    </p>
+
+    <p>
+        Figures 4 and 5 demonstrate that although Gravesend
+        generally has favorable mobility outcomes, considerable
+        differences remain between individual Census tracts.
+        These findings highlight the importance of examining
+        economic inequality at the neighborhood and Census
+        tract levels rather than relying solely on borough
+        averages. Policies that improve educational opportunities,
+        affordable housing, and access to employment could
+        potentially help reduce these disparities. However,
+        the data does not establish a direct causal relationship
+        between these policies and the observed outcomes.
+    </p>
+
+    <h3>Data Limitations</h3>
+
+    <p>
+        Of the 41 Census tracts identified in Gravesend,
+        40 were available in the merged Opportunity Atlas
+        dataset. Census tract 31401 was not found, potentially
+        due to differences in Census boundary years.
+        Additionally, the analysis uses Census tract averages
+        rather than individual household outcomes.
+    </p>
+
+    <h3>Conclusion</h3>
+
+    <p>
+        The analysis demonstrates that Gravesend has stronger
+        and more consistent economic mobility outcomes than
+        Brooklyn and New York City overall. Children from
+        lower-income families in Gravesend are predicted to
+        achieve higher adult income ranks, and the majority
+        of the neighborhood's Census tracts exceed Brooklyn's
+        average. Nevertheless, several lower-performing tracts
+        reveal that economic inequality remains present even
+        within relatively successful neighborhoods. These
+        findings emphasize the importance of geographic
+        location when examining intergenerational economic
+        mobility.
+    </p>
+
+    <h3>Data and Source Code</h3>
+
+    <ul>
+        <li>
+            <a href="hc6.py">HC6 Data Preparation Program</a>
+        </li>
+        <li>
+            <a href="hc7.py">HC7 Data Analysis Program</a>
+        </li>
+        <li>
+            <a href="nyc_opportunity.csv">Download Dataset</a>
+        </li>
+        <li>
+            <a href="https://www.opportunityatlas.org/">
+                Opportunity Atlas
+            </a>
+        </li>
+    </ul>
+
+</section>
 
         <!-- Sources -->
 
