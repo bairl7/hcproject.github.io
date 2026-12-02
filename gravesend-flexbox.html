@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Gravesend | Opportunity Atlas</title>
+<style>*{box-sizing:border-box}body{--bg:#090909;--panel:#171717;--ink:#fafafa;--line:#343434;--red:#ef4035;display:flex;flex-direction:column;min-height:100vh;margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Arial,sans-serif}body.light{--bg:#f5f5f5;--panel:white;--ink:#191919;--line:#ddd;--red:#b92320}header,footer{background:#000;color:white;padding:35px 5%}header h1{font-size:clamp(40px,7vw,85px);line-height:1.05;margin:12px 0;letter-spacing:-3px}#main{display:flex;flex:1;gap:16px;padding:20px;max-width:1500px;width:100%;margin:auto}#main>article{flex:1;min-width:0;order:2}#main>nav{flex:0 0 170px;order:1}#main>aside{flex:0 0 190px;order:3}nav,aside,section{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:20px}nav,aside{align-self:flex-start}nav a{display:block;padding:9px 0}section{margin-bottom:18px}h2{font-size:32px;line-height:1.2}h3,a,.accent{color:var(--red)}.cards{display:flex;flex-wrap:wrap;align-items:stretch;gap:12px}.card{flex:1 1 155px;border:1px solid var(--line);padding:15px;border-radius:8px}.card strong{display:block;font-size:26px;color:var(--red)}button,select{background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:10px;border-radius:6px;font:inherit;cursor:pointer}button:hover{border-color:var(--red)}img{max-width:100%;border-radius:8px}tr{background:var(--panel)!important}th{background:#b92320;color:white}td,th{border-bottom:1px solid var(--line)}div[style*="background:#183153"]{background:var(--red)!important}div[style*="background:#e9e9e9"]{background:var(--line)!important}.track{background:var(--line);height:16px;border-radius:4px}.fill{background:var(--red);height:100%;border-radius:4px}summary{cursor:pointer}html{scroll-behavior:smooth}@media(max-width:850px){#main{flex-direction:column}#main>nav,#main>aside{flex:auto;width:100%}nav a{display:inline-block;margin-right:12px}}</style>
+<meta content="width=device-width, initial-scale=1" name="viewport"/></head>
+<body>
+<header>
+<h1>Where you grow up matters.</h1><p>Gravesend, Brooklyn</p>
+<p>Exploring Economic Mobility</p>
+<p>Hunter College | CSCI 127 Honors Project | Bair Lantsynov</p>
+</header><div id="main"><nav aria-label="Research navigation"><strong>EXPLORE</strong><a href="#about">Overview</a><a href="#demographics">Demographics</a><a href="#mobility">Mobility</a><a href="#brooklyn">Brooklyn</a><a href="#spotlight">Spotlight</a><a href="#analysis">Analysis</a><a href="#sources">Sources</a><button id="theme">Light mode</button></nav><article><section id="about">
+<h2>About Gravesend</h2>
+<p>Gravesend is a historic neighborhood located in
+    southern Brooklyn, New York City. The neighborhood
+    is primarily residential and is home to culturally
+    diverse communities.</p>
+<h2 id="demographics">Demographic Profile</h2><div class="cards"><div class="card">District 11<strong>183,378</strong>Residents</div><div class="card">District 13<strong>116,992</strong>Residents</div><div class="card">District 15<strong>143,120</strong>Residents</div></div><h3>Interactive district comparison</h3><label for="metric">Choose indicator: </label><select id="metric"><option value="0">Population</option><option value="1">Household income</option><option value="2">Poverty rate</option><option value="3">Foreign-born</option><option value="4">Education</option></select><div id="chart"></div>
+<p>Since the geographic boundaries of Gravesend do not
+    necessarily align with Census statistical boundaries,
+    this research examines three surrounding Public Use
+    Microdata Areas (PUMAs) to provide a broader understanding
+    of the neighborhood's demographic and economic
+    characteristics.</p>
+<ul>
+<li><strong>Community District 11:</strong>
+        Bensonhurst and Bath Beach</li>
+<li><strong>Community District 13:</strong>
+        Coney Island and Brighton Beach</li>
+<li><strong>Community District 15:</strong>
+        Sheepshead Bay and Gravesend East</li>
+</ul>
+<p>These districts represent larger statistical areas
+    rather than Gravesend alone. Therefore, their populations
+    and economic statistics should not be interpreted as
+    exact figures for the neighborhood itself.</p>
+<h3>Population by District</h3>
+<p>District 11 - Bensonhurst and Bath Beach
+        <strong style="float:right;">183,378</strong>
+</p>
+<div style="background:#e9e9e9; border-radius:5px;">
+<div style="width:100%; height:25px;
+        background:#183153; border-radius:5px;"></div>
+</div>
+<p>District 13 - Coney Island and Brighton Beach
+        <strong style="float:right;">116,992</strong>
+</p>
+<div style="background:#e9e9e9; border-radius:5px;">
+<div style="width:63.8%; height:25px;
+        background:#183153; border-radius:5px;"></div>
+</div>
+<p>District 15 - Sheepshead Bay and Gravesend East
+        <strong style="float:right;">143,120</strong>
+</p>
+<div style="background:#e9e9e9; border-radius:5px;">
+<div style="width:78.0%; height:25px;
+        background:#183153; border-radius:5px;"></div>
+</div>
+<h3>Demographic and Economic Comparison</h3>
+<div style="overflow-x:auto;">
+<table style="width:100%; border-collapse:collapse;
+    text-align:center; font-size:15px;">
+<tr style="background:#183153; color:white;">
+<th style="padding:12px;">Indicator</th>
+<th>District 11</th>
+<th>District 13</th>
+<th>District 15</th>
+</tr>
+<tr>
+<td style="padding:12px;">Population</td>
+<td>183,378</td>
+<td>116,992</td>
+<td>143,120</td>
+</tr>
+<tr style="background:#f0f3f7;">
+<td style="padding:12px;">Median Age</td>
+<td>41.4</td>
+<td>48.3</td>
+<td>44.3</td>
+</tr>
+<tr>
+<td style="padding:12px;">
+            Median Household Income</td>
+<td>$69,487</td>
+<td>$44,377</td>
+<td>$66,495</td>
+</tr>
+<tr style="background:#f0f3f7;">
+<td style="padding:12px;">Poverty Rate</td>
+<td>16.1%</td>
+<td>20.8%</td>
+<td>16.0%</td>
+</tr>
+<tr>
+<td style="padding:12px;">
+            Per Capita Income</td>
+<td>$33,299</td>
+<td>$32,223</td>
+<td>$36,409</td>
+</tr>
+<tr style="background:#f0f3f7;">
+<td style="padding:12px;">
+            Foreign-Born Population</td>
+<td>58.5%</td>
+<td>56.8%</td>
+<td>48.5%</td>
+</tr>
+<tr>
+<td style="padding:12px;">
+            Bachelor's Degree or Higher</td>
+<td>30.4%</td>
+<td>37.8%</td>
+<td>38.1%</td>
+</tr>
+<tr style="background:#f0f3f7;">
+<td style="padding:12px;">
+            Median Owner-Occupied Home Value</td>
+<td>$1,059,900</td>
+<td>$580,500</td>
+<td>$840,800</td>
+</tr>
+<tr>
+<td style="padding:12px;">
+            Non-English Language at Home</td>
+<td>74.1%</td>
+<td>67.5%</td>
+<td>62.1%</td>
+</tr>
+<tr style="background:#f0f3f7;">
+<td style="padding:12px;">
+            Average Commute Time</td>
+<td>45 min</td>
+<td>43.6 min</td>
+<td>41.4 min</td>
+</tr>
+</table>
+</div>
+<h3>Median Household Income</h3>
+<p>District 11
+        <strong style="float:right;">$69,487</strong>
+</p>
+<div style="background:#e9e9e9; border-radius:5px;">
+<div style="width:100%; height:25px;
+        background:#183153; border-radius:5px;"></div>
+</div>
+<p>District 13
+        <strong style="float:right;">$44,377</strong>
+</p>
+<div style="background:#e9e9e9; border-radius:5px;">
+<div style="width:63.9%; height:25px;
+        background:#183153; border-radius:5px;"></div>
+</div>
+<p>District 15
+        <strong style="float:right;">$66,495</strong>
+</p>
+<div style="background:#e9e9e9; border-radius:5px;">
+<div style="width:95.7%; height:25px;
+        background:#183153; border-radius:5px;"></div>
+</div>
+<h3>The differences</h3>
+<p>District 11 has the largest population and the
+    highest estimated median household income among the
+    three districts. District 13 has the lowest median
+    household income of $44,377 and the highest estimated
+    poverty rate of 20.8%. District 15 has a median
+    household income of $66,495 and the highest estimated
+    percentage of residents with a bachelor's degree
+    or higher.</p>
+<p>All three districts have substantial immigrant
+    populations. District 11 has the highest estimated
+    foreign-born population percentage at 58.5%, followed
+    by District 13 at 56.8% and District 15 at 48.5%.
+    Additionally, more than 60% of the relevant population
+    in each district speaks a language other than English
+    at home. These statistics reflect the cultural and
+    linguistic diversity of southern Brooklyn.</p>
+<p>The differences in income, poverty, education,
+    and housing values provide important context for
+    studying economic mobility. However, current
+    demographic statistics do not directly measure
+    intergenerational economic mobility. Census tract-level
+    Opportunity Atlas data is needed to examine the
+    relationship between childhood neighborhoods and
+    economic outcomes in adulthood.</p>
+<h3>Data Limitations</h3>
+<p>The statistics presented are estimates from the
+    2024 American Community Survey and are subject to
+    margins of error. Language statistics are based on
+    five-year estimates, while the other indicators shown
+    use one-year estimates. Because the districts cover
+    areas beyond Gravesend, the data should be treated as
+    regional context rather than exact neighborhood-level
+    statistics.</p>
+<h3>Sources</h3>
+<ul>
+<li>
+<a href="https://censusreporter.org/profiles/79500US3604311-nyc-brooklyn-community-district-11-bensonhurst-bath-beach-puma-ny/">
+                Census Reporter - Community District 11
+            </a>
+</li>
+<li>
+<a href="https://censusreporter.org/profiles/79500US3604313-nyc-brooklyn-community-district-13-coney-island-brighton-beach-puma-ny/">
+                Census Reporter - Community District 13
+            </a>
+</li>
+<li>
+<a href="https://censusreporter.org/profiles/79500US3604315-nyc-brooklyn-community-district-15-sheepshead-bay-gravesend-east-puma-ny/">
+                Census Reporter - Community District 15
+            </a>
+</li>
+</ul>
+</section><section id="mobility">
+<h2> Economic Mobility Summary</h2>
+<p>Intergenerational economic mobility refers to how 
+    children's income in adulthood compares to their 
+    parents' income. In the 1940s, approximately 90% of 
+    children grew up to earn more than their parents, 
+    compared to around 50% in more recent generations. 
+    Economic mobility can be influenced by factors such 
+    as geographic location, race, gender, education, 
+    family stability, and social capital. The Opportunity 
+    Atlas uses Census data and federal tax records to 
+    examine the economic outcomes of approximately 
+    20.5 million Americans born between 1978 and 1983. 
+    Its data is organized by Census tracts, allowing 
+    researchers to identify differences in economic 
+    opportunities between neighborhoods. However, the 
+    dataset has limitations, including incomplete 
+    representation of immigrant populations and potential 
+    inaccuracies in income records for the lowest-income 
+    households.</p>
+<p>
+<strong>Source:</strong>
+<a href="https://www.opportunityatlas.org/">
+            The Opportunity Atlas
+        </a>
+</p>
+</section><section id="brooklyn">
+<h2>Economic Opportunity in Brooklyn</h2>
+<p>Economic opportunities vary significantly across
+    Brooklyn's neighborhoods. Neighborhoods such as DUMBO,
+    Park Slope, and Brooklyn Heights have relatively high
+    median household incomes due to factors such as business
+    development, access to employment, and demand for housing.
+    In contrast, neighborhoods such as Brownsville, East New
+    York, and Coney Island face economic challenges, including
+    higher poverty rates and limited employment opportunities.
+    Historical factors such as redlining, school segregation,
+    and immigration patterns have also shaped the distribution
+    of economic opportunities throughout the borough.
+    Recent initiatives focused on affordable housing and
+    workforce development aim to reduce these inequalities.
+    Compared to other New York City boroughs, Brooklyn falls
+    in the middle in terms of household income and poverty
+    levels while maintaining a highly diverse population.</p>
+<h3>Median Household Income Across Brooklyn</h3>
+<div style="margin: 25px 0;">
+<p>DUMBO <strong style="float:right;">$200,000+</strong></p>
+<div style="background:#e9e9e9; border-radius:5px;">
+<div style="width:100%; height:25px; background:#183153; border-radius:5px;"></div>
+</div>
+<p>Park Slope <strong style="float:right;">$192,000+</strong></p>
+<div style="background:#e9e9e9; border-radius:5px;">
+<div style="width:96%; height:25px; background:#183153; border-radius:5px;"></div>
+</div>
+<p>Brooklyn Heights <strong style="float:right;">$179,000+</strong></p>
+<div style="background:#e9e9e9; border-radius:5px;">
+<div style="width:89.5%; height:25px; background:#183153; border-radius:5px;"></div>
+</div>
+<p>Brownsville <strong style="float:right;">$45,980</strong></p>
+<div style="background:#e9e9e9; border-radius:5px;">
+<div style="width:22.99%; height:25px; background:#183153; border-radius:5px;"></div>
+</div>
+<p>Coney Island <strong style="float:right;">$45,880</strong></p>
+<div style="background:#e9e9e9; border-radius:5px;">
+<div style="width:22.94%; height:25px; background:#183153; border-radius:5px;"></div>
+</div>
+</div>
+<p style="font-size:13px; color:#666;">
+    Source: HC4 - Opportunity in My Borough.
+    Values marked with + represent lower-bound estimates.
+</p>
+</section><section id="spotlight">
+<h2>Neighborhood Spotlight</h2>
+<img alt="Gravesend" src="spotlight.png"/>
+</section><section id="analysis">
+<h2>Data Analysis</h2>
+<p></p>
+</section><section id="sources">
+<h2>Sources</h2>
+<a href="https://www.opportunityatlas.org/">
+        Opportunity Atlas
+    </a>
+<p>Layout inspiration: <a href="https://www.quackit.com/css/flexbox/examples/">Quackit CSS Flexbox Examples</a> — Website Layout 1 and stretch cards, adapted for this project.</p></section></article><aside><h3>At a glance</h3><p><strong>03</strong><br/>Districts</p><p><strong>20.5M</strong><br/>Atlas study population</p><a href="#sources">Research sources</a></aside></div>
+
+
+
+
+
+
+
+<footer>
+    CSCI 127 Honors Project | Fall 2026
+</footer>
+<script>// Theme switch and chart interaction.
+const theme = document.getElementById('theme');
+theme.onclick = function(){document.body.classList.toggle('light');theme.textContent=document.body.classList.contains('light')?'Dark mode':'Light mode';};
+const data=[[183378,116992,143120],[69487,44377,66495],[16.1,20.8,16],[58.5,56.8,48.5],[30.4,37.8,38.1]];
+function drawChart(){const index=Number(document.getElementById('metric').value);const values=data[index];const max=index>1?100:Math.max(...values);let html='';for(let i=0;i<3;i++){let value=values[i];let label=(index===1?'$':'')+value.toLocaleString('en-US')+(index>1?'%':'');html+='<p>District '+[11,13,15][i]+' — '+label+'</p><div class="track"><div class="fill" style="width:'+(value/max*100)+'%"></div></div>';}document.getElementById('chart').innerHTML=html;}
+document.getElementById('metric').onchange=drawChart;drawChart();</script></body>
+</html>
